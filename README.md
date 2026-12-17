@@ -72,7 +72,7 @@ Screenshot halaman website akan ditambahkan pada bagian ini.
 
 8. Video Presentasi
 
-Tautan video presentasi UAS akan ditambahkan setelah video selesai dibuat.
+Tautan video presentasi UAS AURELIA HOTEL
 
 https://drive.google.com/file/d/1EcM9MOqXSL57ratnDtG0v0JFBmlo5OLr/view?usp=sharing
 
