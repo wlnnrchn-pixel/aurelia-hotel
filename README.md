@@ -74,7 +74,7 @@ Screenshot halaman website akan ditambahkan pada bagian ini.
 
 Tautan video presentasi UAS akan ditambahkan setelah video selesai dibuat.
 
----
+https://drive.google.com/file/d/1EcM9MOqXSL57ratnDtG0v0JFBmlo5OLr/view?usp=sharing
 
 Project UAS Pemrograman Web 1
 AURELIA HOTEL – 2026
