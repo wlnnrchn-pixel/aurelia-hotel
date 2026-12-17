@@ -62,13 +62,13 @@ Screenshot halaman website akan ditambahkan pada bagian ini.
 ## 7. Screenshot Website
 
 ### A. Halaman Utama
-![Homepage AURELIA HOTEL](assets/images/homepage.png)
+![Homepage](homepage.png)
 
 ### B. Formulir Reservasi
-![Formulir Reservasi](assets/images/reservasi.png)
+![Formulir Reservasi](reservasi.png)
 
 ### C. Data Reservasi
-![Tabel Data Reservasi](assets/images/data_reservasi.png)
+![Data Reservasi](data_reservasi.png)
 
 8. Video Presentasi
 
